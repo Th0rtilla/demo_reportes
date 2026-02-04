@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 function agregarFila(){
     const tbody = document.querySelector("#tabla tbody");
-    const fila = document.querySelector("tr");
+    const fila = document.createElement("tr");
 
     fila.innerHTML =
         `<td><input type="time" id="inicio"></td>
