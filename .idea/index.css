@@ -1,0 +1,146 @@
+*{
+    margin:	0% 0% 0% 0%;
+    padding: 0;
+
+}
+
+.informacion{
+    position: static;
+    display: flex;
+    height: 8em;
+    width: 100%;
+}
+
+.logo{
+    background-image: url("resources/veladora-mistica-168167.jpg");
+    background-size: cover;
+    height: 100%;
+    width: 200px;
+
+}
+
+.formato{
+    height: 100%;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+#form_1{
+    height: 30%;
+    width: 100%;
+    font-size: 20px;
+    color: grey;
+
+}
+
+#form_2{
+    border-top:1px solid gray;
+    height: 70%;
+    width: 100%;
+    color: black;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.datos{
+    height: 100%;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+#linea, #fecha, #operador{
+    height: 33%;
+    width: 100%;
+}
+
+.titulo{
+    font-weight: bold;
+}
+
+#datos{
+    height: 0.5px;
+    width: 60%;
+    background-color: black;
+    margin-left: 20%;
+}
+
+#reportes{
+    height: 0.5px;
+    width: 90%;
+    background-color: black;
+    margin-left: 5%;
+}
+
+.reporte{
+    position: static;
+    display: flex;
+    width: 100%;
+}
+
+.apartados{
+    justify-content: center;
+    display: flex;
+
+    width: 100%;
+}
+table{
+    width: 100%;
+}
+tr{
+    width: 100%;
+    display: flex;
+    border-bottom: lightgray solid 1px;
+}
+
+td{
+    width: 12.7%;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    padding: 10px;
+}
+
+#eliminar{
+    width: 11%;
+}
+
+tbody{
+    width: 100%;
+
+}
+
+.delete{
+    width: auto;
+    height: 30px;
+    color: white;
+    border: 0.5px solid #b02a37;
+    border-radius: 5px;
+    background-color: #bb2d3b;
+    background-size: cover;
+    justify-content: center;
+    padding: 5px;
+}
+
+.save{
+    width: auto;
+    height: 30px;
+    color: white;
+    border: 0.5px solid #146c43;
+    border-radius: 5px;
+    background-color: #157347;
+    background-size: cover;
+    justify-content: center;
+    padding: 5px;
+}
+
+.motivos_de_paro, .personal_relizo_trabajo{
+
+
+    width: 100%;
+}

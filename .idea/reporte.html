@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <title>REPORTE DE LINEA</title>
+</head>
+<body>
+    <div class="informacion">
+        <div class="logo"></div>
+        <div class="formato">
+            <div class="formato" id="form_1">
+                <p>DOCUMENTO DEL SISTEMA DE GESTION DE CALIDAD</p>
+            </div>
+            <div class="formato" id="form_2">
+                <p>REPORTE DE PAROS EN LINEA</p>
+            </div>
+        </div>
+        <div class="datos">
+            <div class="datos" id="linea">
+                <p class="titulo">Linea:</p>
+                <p>4</p>
+                <hr id="datos">
+            </div>
+            <div class="datos" id="fecha">
+                <p class="titulo">Fecha:</p>
+                <p>29/Ene/26</p>
+                <hr id="datos">
+            </div>
+            <div class="datos" id="operador">
+                <p class="titulo">Operador:</p>
+                <p>Juan Ceballos</p>
+            </div>
+        </div>
+    </div>
+    <hr id="reportes">
+    <br>
+    <button onclick="agregarFila()">Agregar fila</button>
+    <div class="reporte">
+        <table id="tabla">
+            <thead>
+                <tr class="apartados">
+                    <td><p>HORA DE REPORTE</p></td>
+                    <td><p>HORA DE ATENCIÓN</p></td>
+                    <td><p>MOTIVO DE PARO</p></td>
+                    <td><p>PERSONAL QUE REALIZO EL TRABAJO</p></td>
+                    <td><p>ACCIÓN TOMADA</p></td>
+                    <td><p>HORA FINAL</p></td>
+                    <td><p>DURACIÓN</p></td>
+                    <td></td>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><p>7:00</p></td>
+                    <td><p>7:00</p></td>
+                    <td><p>TKG caliente y falta de personal</p></td>
+                    <td><p>Lider</p></td>
+                    <td><p>Enfriar cera y esperar personal</p></td>
+                    <td><p>7:33</p></td>
+                    <td><p>33 Min</p></td>
+                    <td id="eliminar"><button class="delete">Eliminar</button></td>
+                </tr>
+                <tr>
+                    <td><input type="time" id="inicio"></td>
+                    <td><input type="time" id="atencion"></td>
+                    <td>
+                        <select class="motivos_de_paro" placeholder="Seleccione el motivo">
+                            <option value="" selected disabled>Elige una opción</option>
+                            <option value="Etiquetadora">Fallo en Etiquetadora</option>
+                            <option value="Estrella">Fallo en Estrella Insertadora de Vasos</option>
+                            <option value="Pabiladora">Fallo en Pabiladora</option>
+                            <option value="Llenadora">Fallo en Llenadora</option>
+                            <option value="Separador">Fallo en Separador de Pucks</option>
+                            <option value="Empujador">Fallo en Empujador</option>
+                            <option value="Succionador">Fallo en Succionador</option>
+                            <option value="Banda T">Fallo en Banda Transportadora</option>
+                            <option value="Taponeadora">Fallo en Taponeadora</option>
+                            <option value="TKG">Fallo en TKG</option>
+                            <option value="Comida">Comida</option>
+                            <option value="Operacion">Operación</option>
+                        </select>
+                    </td>
+                    <td>
+                        <select class="personal_relizo_trabajo">
+                            <option value="" selected disabled>Elige una opción</option>
+                            <option value="Lider">Lider</option>
+                            <option value="Operador">Operador</option>
+                            <option value="Mantenimiento">Mantemiento</option>
+                            <option value="Etiquetador">Etiquetador</option>
+                        </select>
+                    </td>
+                    <td>
+                        <textarea class="acciones" id="acciones" rows="3" cols=auto placeholder="Acciones tomadas"></textarea>
+                    </td>
+                    <td>
+                        <input type="time" id="fin">
+                    </td>
+                    <td id="resultado">0</td>
+                    <td id="guardar"><button class="save">Guardar</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
