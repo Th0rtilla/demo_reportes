@@ -125,6 +125,7 @@ tbody{
     background-size: cover;
     justify-content: center;
     padding: 5px;
+    margin: 3px;
 }
 
 .save{
@@ -137,10 +138,14 @@ tbody{
     background-size: cover;
     justify-content: center;
     padding: 5px;
+    margin: 3px;
 }
 
 .motivos_de_paro, .personal_relizo_trabajo{
-
-
     width: 100%;
+}
+
+.botones{
+    flex-direction: column;
+    justify-content: center;
 }
