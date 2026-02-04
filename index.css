@@ -12,7 +12,7 @@
 }
 
 .logo{
-    background-image: url("resources/veladora-mistica-168167.jpg");
+    background-image: url(".idea/resources/veladora-mistica-168167.jpg");
     background-size: cover;
     height: 100%;
     width: 200px;
