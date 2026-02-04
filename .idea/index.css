@@ -149,3 +149,18 @@ tbody{
     flex-direction: column;
     justify-content: center;
 }
+
+.agregar{
+    height: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.nuevaFila{
+    padding: 20px;
+    border-radius: 5px;
+    color: white;
+    background-color: #0d6efd;
+    border: 0.5px solid #0a58ca;
+}
