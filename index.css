@@ -1,5 +1,5 @@
 *{
-    margin:	0% 0% 0% 0%;
+    margin:	0;
     padding: 0;
 
 }
@@ -163,4 +163,67 @@ tbody{
     color: white;
     background-color: #0d6efd;
     border: 0.5px solid #0a58ca;
+}
+/* CSS para el mensaje de que se guardó */
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #0f172a;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+    font-weight: 600;
+    z-index: 1000;
+}
+
+.toast.show {
+    display: block;
+}
+
+/* CSS para confirmación de elimar*/
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.modal-contenido {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 300px;
+    text-align: center;
+}
+
+.acciones-modal button {
+    margin: 10px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    font-weight: bold;
+}
+
+.oculto{
+    display: none;
+}
+
+/*CSS de campos deshabilitados*/
+input:disabled,
+select:disabled,
+textarea:disabled {
+    background-color: #f1f5f9;
+    cursor: not-allowed;
+}
+
+button:disabled{
+    background-color: #6c757d;
+    cursor: not-allowed;
+    color: #ffff;
+    border-color: #6c757d;
 }
